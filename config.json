@@ -1,0 +1,18 @@
+{
+
+  "datastore.metric.host": "0.0.0.0",//优先级1
+  "host": {
+    "address": "localhost",
+    "port": 5799
+  },
+  "datastore": {
+    "metric": {
+      "host": "127.0.0.1",//优先级2
+      "port": 3099
+    },
+    "warehouse": {
+      "host": "198.0.0.1",
+      "port": 2112
+    }
+  }
+}
